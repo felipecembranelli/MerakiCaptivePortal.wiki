@@ -15,7 +15,7 @@ Web application written using Python and hosted on GAE. It has one authenticatio
 
 ![](https://github.com/felipecembranelli/MerakiCaptivePortal/blob/master/Screenshots/tela2.PNG)
 
-![](https://github.com/felipecembranelli/MerakiCaptivePortal/blob/master/Screenshots/Python1.PNG)
+![](https://github.com/felipecembranelli/MerakiCaptivePortal/blob/master/Screenshots/python1.PNG)
 
 Source-code: https://github.com/felipecembranelli/MerakiCaptivePortal/tree/master/Splash
 
@@ -23,7 +23,7 @@ Source-code: https://github.com/felipecembranelli/MerakiCaptivePortal/tree/maste
 
 Admin web application written using Python and hosted on GAE. It shows the Meraki's authorized users:
 
-![](https://github.com/felipecembranelli/MerakiCaptivePortal/blob/master/Screenshots/Admin.PNG)
+![](https://github.com/felipecembranelli/MerakiCaptivePortal/blob/master/Screenshots/admin.PNG)
 
 Fonte: https://github.com/felipecembranelli/MerakiCaptivePortal/tree/master/Admin
 
