@@ -1,23 +1,29 @@
-# Welcome to the MerakiCaptivePortal wiki!
+# Welcome to the MerakiCaptivePortal wiki
 
 ## Referências
-Foi utilizado o método de autorização Click-through, descrito na documentação do Meraki.
+I used the click-through authorization method, described on the Meraki's documentation.
 
-## Visão Geral da Solução
+## Solution Overview
 
-Os seguintes componentes compoem a solução:
+The solution is composed by two modules:
 
 ### Splash Page
 
-Aplicação desenvolvida em Python e hospedada no GAE. Contem a tela de autenticação e mecanismo de autorização.
+Web application written using Python and hosted on GAE. It has one authentication screen and a authorization mechanism:
 
-Screen Shots:
 ![](https://github.com/felipecembranelli/MerakiCaptivePortal/blob/master/Screenshots/tela1.PNG)
 
+![](https://github.com/felipecembranelli/MerakiCaptivePortal/blob/master/Screenshots/tela2.PNG)
+
+![](https://github.com/felipecembranelli/MerakiCaptivePortal/blob/master/Screenshots/Python1.PNG)
+
+Source-code: https://github.com/felipecembranelli/MerakiCaptivePortal/tree/master/Splash
 
 ### Admin Portal
 
-Aplicação desenvolvida em Python /GAE que tem o objetivo de mostrar os usuários já autorizados pelo Meraki. Faz a leitura da “Kind” User do datastore e exibe os dados na tela.
+Admin web application written using Python and hosted on GAE. It shows the Meraki's authorized users:
+
+![](https://github.com/felipecembranelli/MerakiCaptivePortal/blob/master/Screenshots/Admin.PNG)
 
 Fonte: https://github.com/felipecembranelli/MerakiCaptivePortal/tree/master/Admin
 
