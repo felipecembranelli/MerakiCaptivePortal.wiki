@@ -1,6 +1,6 @@
 # Meraki Captive Portal Sample wiki
 
-## Referências
+## References
 I used the click-through authorization method, described on the Meraki's documentation.
 
 ## Solution Overview
